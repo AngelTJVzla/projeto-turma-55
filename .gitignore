@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Env
+.env
+
+# VSCode
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+build/
+
+# Personal files
+.idea/

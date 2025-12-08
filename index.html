@@ -4,32 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Angel Ontiveros - Curriculum</title>
-    <link rel="stylesheet" href="stile.css">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Curriculum de Angel Ontiveros — Planejamento e Controle da Produção, Logística y Desarrollador Front-end en formación.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 </head>
-<header>  
-   
-    <img src="/img/angel.jpg" alt="">
-  <h1>Angel Ontiveros</h1>
-    <p>Planejamento e Controle da Produção (PCP)| Logística| Contabilidade| Professional Developer|Scrum Master</p>
-</header>
 <body>
-  <main>
-    <div>
-    <a href="https://github.com/AngelOntiveros" target="_blank">
-          <i class="fab fa-github"></i> GitHub
-        <br>
-
-        <a href="https://www.linkedin.com/in/angel-ontiveros-3b4b2521b/" target="_blank">
-          <i class="fab fa-linkedin"></i> LinkedIn
-        </a>
-        <br>
-        <a href="https://www.instagram.com/angel_ontiveros/" target="_blank">
-          <i class="fab fa-instagram"></i> Instagram
-        </a>
-        <br>
-
+  <header>
+    <img src="img/angel.jpg" alt="Foto de Angel Ontiveros">
+    <div class="header-info">
+      <h1>Angel Ontiveros</h1>
+      <p>Planejamento e Controle da Produção (PCP) | Logística | Contabilidade | Professional Developer | Scrum Master</p>
     </div>
+  </header>
+  <main>
+    <nav class="social-media" aria-label="Redes sociales">
+      <ul class="social-links">
+        <li><a href="https://github.com/AngelTJVzla" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/angel-ontiveros/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/angelontiveroshq/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a></li>
+        </ul>
+      </nav>
+    
+      <!-- Ação: baixar/imprimir CV -->
+      <div class="header-actions no-print">
+        <button id="print-cv" type="button">Baixar CV (PDF)</button>
+      </div>
+      </ul>
+    </nav>
+
     <section class="about-me">
       <h2>Sobre mim</h2>
       <p class="elevator-pitch">
@@ -40,6 +43,7 @@
       <p class="career-focus">
         Desenvolvedor Front-end em formação, com sólida base em HTML, CSS e JavaScript.
         Busco oportunidades para criar soluções tecnológicas inovadoras que otimizem processos empresariais,
+
         aproveitando minha experiência única em gestão e tecnologia.
       </p>
     </section>
@@ -47,8 +51,8 @@
     <section class="job">
       <div class="job-header">
         <h3>Assistente de PCP</h3>
-        <span class="company">Brasão Supermercados</span>
-        <span class="period">Março 2020 - Presente</span>
+        <a class="company" href="#" target="_blank" rel="noopener noreferrer">Brasão Supermercados</a>
+        <span class="period"><time datetime="2020-03">Março 2020</time> – Presente</span>
       </div>
       <div class="job-body">
         <h4>Principais responsabilidades</h4>
@@ -59,39 +63,57 @@
         </ul>
       </div>
     </section>
-    <section>
-      <h3>Estagiário de Logística | Empresa XYZ</h3>
-      <p>Janeiro 2019 - Dezembro 2019</p>
-      <ul>
-        <li>Auxílio na gestão de estoque e distribuição.</li>
-        <li>Implementação de melhorias no sistema logístico.</li>
-      </ul>
+    <section class="job">
+      <div class="job-header">
+        <h3>Operador Trainer</h3>
+        <a class="company" href="#" target="_blank" rel="noopener noreferrer">AngelLira Rastreamiento Satelital</a>
+        <span class="period"><time datetime="2019-06">Junio 2019</time> – <time datetime="2020-02">Fevereiro 2020</time></span>
+      </div>
+      <div class="job-body">
+        <h4>Principais responsabilidades</h4>
+        <ul>
+          <li>Auxílio na gestão de segurança na logistica  de empressas parceiras.</li>
+          <li>Oferecer sugestão no geito correto no transporte de mercadorias .</li>
+          <li>Seguimiento em tempo real das rutas , clima e demais variaveis para fornecer ajuda practica para os motoristas e minimizar riscos proprios do transporte de alto valor.  </li>
+        </ul>
+      </div>
     </section>
     <h2>Educação</h2>
     <section>
       <ul>
-        <li>Graduação em Administração de Empresas</li>
-        <li>Universidade UPSAL, Venezuela - Concluído em 2014</li>
-        <li>Técnico em Logística</li>
-        <li>CEDUP - Concluído em 2020</li>
-        <li>Profissional Developer</li>
-        <li>Digital House Brasil - Concluído em 2022</li>
+          <li>Profissional Developer/ Digital House Brasil, Brasil - Concluído em 2022</li>
+           <li>Técnico em Logística/ CEDUP, Brasil - Concluído em 2020</li>
+        <li>Graduação em Administração de Empresas/ UPSAL, Venezuela - Concluído em 2014</li>
+        <li>Estadigrafo/ UCV - 3 anos não Concluído 2003</li>
       </ul>
     
     </section>
-    <h2>Habilidades</h2>
-    <section>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
-        <li>Node.js</li>
-      </ul>
+    <section class="skills-columns">
+      <div class="skills-column">
+        <h2>Hard Skills</h2>
+        <ul class="skills-list hard">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+        </ul>
+      </div>
+      <div class="skills-column">
+        <h2>Soft Skills</h2>
+        <ul class="skills-list soft">
+          <li>Trabajo en Equipo</li>
+          <li>Comunicación</li>
+          <li>Resolución de Problemas</li>
+          <li>Adaptabilidad</li>
+          <li>Liderazgo</li>
+        </ul>
+      </div>
     </section>
 
   </main>
 
-
+<script src="index.js"></script>
 </body>
+ 
 </html>
